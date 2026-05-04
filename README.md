@@ -2,7 +2,7 @@
 
 > Türkiye'de gayrimenkul yatırımı yapmadan önce, lokasyon bazlı acele kamulaştırma riskini Resmi Gazete arşivi ve ilgili bakanlık kaynaklarından **canlı** tarayan bir Claude skill'i.
 
-[Tapu.com](https://www.tapu.com) tarafından, kurumsal düşünce liderliği çalışmasının açık kaynaklı bir uzantısı olarak yayınlanmıştır.
+[Tapu.com](https://www.tapu.com) tarafından, teknoloji ve düşünce liderliği çalışmasının açık kaynaklı bir uzantısı olarak yayınlanmıştır.
 
 ---
 
